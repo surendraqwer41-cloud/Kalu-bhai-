@@ -1,0 +1,6 @@
+{
+  "name": "Surendra Engine PRO",
+  "description": "Mobile 3D game engine and scene editor powered by Google Filament PBR rendering, Bullet physics, and 3D model importing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
